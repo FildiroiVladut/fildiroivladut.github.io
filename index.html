@@ -271,9 +271,9 @@
         </p>
 
         <div class="hud">
-          <div><strong data-count="6">0</strong><span>Live builds</span></div>
+          <div><strong data-count="7">0</strong><span>Live builds</span></div>
           <div><strong data-count="2020">0</strong><span>Writing code since</span></div>
-          <div><strong data-count="7">0</strong><span>Public repos</span></div>
+          <div><strong data-count="8">0</strong><span>Public repos</span></div>
           <div><strong>&infin;</strong><span>Coffee</span></div>
         </div>
 
@@ -283,8 +283,25 @@
         </div>
       </section>
 
-      <h2 class="section-title" id="projects"><b>01</b> Current build</h2>
+      <h2 class="section-title" id="projects"><b>01</b> Current builds</h2>
       <section class="grid">
+        <article class="card card--featured">
+          <span class="corners"></span>
+          <div class="shot">
+            <span class="badge"><span class="dot"></span>LIVE</span>
+            <img src="assets/hiremecoach.jpg" alt="HireMeCoach results page with career directions and fit scores" loading="lazy" />
+          </div>
+          <div class="body">
+            <span class="idx">// 001 · 2026</span>
+            <h3>HireMeCoach</h3>
+            <p>Honest career coach. A 5-step quiz turns everything you've done into skills scored on evidence, then ranks the career directions where you have a real chance.</p>
+            <div class="tags"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Claude API</span></div>
+            <div class="links">
+              <a href="https://hiremecoach.vercel.app" target="_blank" rel="noopener">Launch ↗</a>
+              <a href="https://github.com/FildiroiVladut/hiremecoach" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
         <article class="card card--featured">
           <span class="corners"></span>
           <div class="shot">
@@ -292,7 +309,7 @@
             <img src="assets/shelf.jpg" alt="Shelf home page" loading="lazy" />
           </div>
           <div class="body">
-            <span class="idx">// 001 · 2026</span>
+            <span class="idx">// 002 · 2026</span>
             <h3>Shelf</h3>
             <p>Reading tracker built on the Open Library API. Search any book, sort it onto shelves, rate it and see your reading stats.</p>
             <div class="tags"><span>React</span><span>TypeScript</span><span>TanStack Query</span><span>Vercel</span></div>
@@ -313,7 +330,7 @@
             <img src="assets/trips.jpg" alt="Map Your Trips with routes drawn over Bucharest" loading="lazy" />
           </div>
           <div class="body">
-            <span class="idx">// 002</span>
+            <span class="idx">// 003</span>
             <h3>Map Your Trips</h3>
             <p>Draw your walks, runs and rides on the map. Distance, pace and totals are calculated from the route.</p>
             <div class="tags"><span>JavaScript</span><span>Leaflet</span><span>OOP</span></div>
@@ -330,7 +347,7 @@
             <img src="assets/recipe.jpg" alt="Recipe App showing a pizza recipe" loading="lazy" />
           </div>
           <div class="body">
-            <span class="idx">// 003</span>
+            <span class="idx">// 004</span>
             <h3>Recipe App</h3>
             <p>Search recipes, scale servings, build a shopping list and save favourites. MVC architecture.</p>
             <div class="tags"><span>ES6</span><span>Webpack</span><span>Babel</span></div>
@@ -347,7 +364,7 @@
             <img src="assets/budget.jpg" alt="Budget Controller" loading="lazy" />
           </div>
           <div class="body">
-            <span class="idx">// 004</span>
+            <span class="idx">// 005</span>
             <h3>Budget Controller</h3>
             <p>Track income and expenses with a running monthly budget, written in ES5.</p>
             <div class="tags"><span>JavaScript</span><span>ES5</span><span>Modules</span></div>
@@ -364,7 +381,7 @@
             <img src="assets/pig.jpg" alt="Pig Game" loading="lazy" />
           </div>
           <div class="body">
-            <span class="idx">// 005</span>
+            <span class="idx">// 006</span>
             <h3>Pig Game</h3>
             <p>Two-player dice game: roll to build your score, but a 1 wipes your turn.</p>
             <div class="tags"><span>JavaScript</span><span>DOM</span></div>
@@ -381,7 +398,7 @@
             <img src="assets/restaurant.jpg" alt="Fine Dining Restaurant website" loading="lazy" />
           </div>
           <div class="body">
-            <span class="idx">// 006</span>
+            <span class="idx">// 007</span>
             <h3>Fine Dining Restaurant</h3>
             <p>One-page restaurant website with video sections and a menu showcase.</p>
             <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
@@ -411,7 +428,7 @@
       const bootLines = [
         '<span class="c">vf@bucharest</span>:~$ ./init --portfolio',
         'loading modules ........ <span class="ok">[ OK ]</span>',
-        'mounting 6 projects .... <span class="ok">[ OK ]</span>',
+        'mounting 7 projects .... <span class="ok">[ OK ]</span>',
       ];
       const boot = document.getElementById("boot");
       if (reduced) boot.innerHTML = bootLines.join("\n");
